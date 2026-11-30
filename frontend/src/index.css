@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure large accessible tap targets on mobile */
+button, a[role="button"] {
+  touch-action: manipulation;
+}

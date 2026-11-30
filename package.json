@@ -1,0 +1,15 @@
+{
+  "name": "suraksha-safety-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suraksha Women's Safety Monitoring Dashboard + Backend",
+  "scripts": {
+    "seed": "backend/.venv/bin/python backend/seed.py",
+    "backend": "cd backend && ./.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000",
+    "frontend": "npm --prefix frontend run dev",
+    "dev": "npx concurrently -n API,UI -c cyan,magenta \"cd backend && ./.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
